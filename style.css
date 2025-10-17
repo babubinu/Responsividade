@@ -1,0 +1,123 @@
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: linear-gradient(to bottom, #121212, #ff0000);
+}
+
+footer {
+  background-color: #000000;
+  color: rgb(233, 228, 228);
+  padding: 15px 10px;
+  border-top: 1px solid rgb(255, 123, 0);
+}
+
+main {
+  min-height: 100vh;
+  padding: 20px 0;
+}
+
+.card {
+  border: 3px solid black;
+  border-radius: 2px;
+  box-shadow: 0 0 10px 0 rgb(255, 123, 0);
+  margin: 20px auto;
+  background-color: #1d1d1d;
+  padding: 10px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+h3{
+  color: rgb(255, 166, 83);
+}
+
+.h2{
+  background-image: linear-gradient(to right,#070672, #0c3f8a, #1411e2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; 
+  display: inline-block; 
+  font-size: 2em;
+  font-weight: bold; 
+}
+
+.cardinfos {
+  border: 3px solid black;
+  border-radius: 2px;
+  background-color: #000000;
+  margin: 10px auto;
+  padding: 15px;
+  max-width: 500px;
+  text-align: left;
+  box-shadow: 0 0 10px 0 rgba(0, 38, 255, 0.548);
+  color: rgb(255, 255, 255);
+}
+
+.meu-input::placeholder {
+  color: white;
+  opacity: 1;
+}
+
+@media (min-width: 1024px) {
+  main {
+    background-image: linear-gradient(to bottom, #121212, #ff66008f);
+  }
+
+  .row-main {
+    flex-direction: row;
+  }
+
+  .cardinfos {
+    width: 100%;
+  }
+}
+
+/* Tablet */
+@media (max-width: 1023px) and (min-width: 601px) {
+  main {
+     background-image: linear-gradient(to bottom, #121212, #ff660077);
+
+  .row-main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cardinfos {
+    width: 90%;
+  }
+
+  .card {
+    max-width: 350px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  main {
+    background-color: #353535;
+  }
+
+  .row-main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    max-width: 90%;
+  }
+
+  .cardinfos {
+    width: 95%;
+    padding: 10px;
+    text-align: center;
+  }
