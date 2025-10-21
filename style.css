@@ -70,7 +70,7 @@ h3{
 
 @media (min-width: 1024px) {
   main {
-    background-image: linear-gradient(to bottom, #121212, #ff66008f);
+    background-image: linear-gradient(to bottom, #121212, #ff6600c4);
   }
 
   .row-main {
@@ -85,7 +85,7 @@ h3{
 /* Tablet */
 @media (max-width: 1023px) and (min-width: 601px) {
   main {
-     background-image: linear-gradient(to bottom, #121212, #ff660077);
+     background-image: linear-gradient(to bottom, #121212, #2500c9bb);
 
   .row-main {
     flex-direction: column;
